@@ -3,491 +3,473 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Wasim Akthar — Angular / MEAN Stack Developer</title>
-<meta name="description" content="Portfolio of Wasim Akthar, Angular Developer specializing in enterprise monitoring platforms.">
+<title>Wasim Akthar — Angular Developer (MEAN Stack) | Chennai, India</title>
+<meta name="description" content="Wasim Akthar is an Angular developer with 3+ years of experience building enterprise monitoring dashboards, reactive forms and REST API integrations with Angular, TypeScript, RxJS and Node.js. Based in Chennai, India.">
+<meta name="author" content="Wasim Akthar">
+<meta name="theme-color" content="#0e1117">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Wasim Akthar — Angular Developer">
+<meta property="og:description" content="Angular, TypeScript, RxJS and Node.js developer. Enterprise monitoring dashboards, reactive forms, REST API integration.">
+<meta name="twitter:card" content="summary">
+<script>document.documentElement.classList.add('js');</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Wasim Akthar",
+  "jobTitle": "Angular Developer",
+  "description": "Angular developer with 3+ years of experience building enterprise web applications and monitoring dashboards.",
+  "email": "mailto:wasimakthar.work@gmail.com",
+  "telephone": "+919884387746",
+  "address": { "@type": "PostalAddress", "addressLocality": "Chennai", "addressCountry": "IN" },
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "Dr. M.G.R Educational and Research Institute" },
+  "knowsAbout": ["Angular", "TypeScript", "JavaScript", "RxJS", "Node.js", "REST APIs", "MongoDB", "MySQL", "PostgreSQL", "IT monitoring dashboards"],
+  "knowsLanguage": ["English", "Tamil", "Hindi", "Japanese"],
+  "sameAs": ["https://www.linkedin.com/in/wasimakthar", "https://github.com/wasim-akthar"]
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:        #10141a;
-    --panel:     #171d26;
-    --panel-2:   #1d2430;
-    --line:      #2a3341;
-    --text:      #e7eaf0;
-    --muted:     #8b93a3;
-    --dim:       #5b6474;
-    --amber:     #f0a868;
-    --amber-dim: #8a6642;
-    --green:     #4fb477;
-    --green-dim: #2c5c40;
-    --red:       #d9695f;
-    --mono: 'JetBrains Mono', ui-monospace, monospace;
-    --sans: 'Inter', system-ui, sans-serif;
+    --bg:#0e1117; --ink:#eef0f4; --muted:#a3abba; --dim:#6b7486;
+    --glass:rgba(24,30,40,.58); --line:rgba(255,255,255,.1); --line2:rgba(255,255,255,.18);
+    --amber:#f0a868; --amber-d:#8a6642; --green:#52c07f; --green-d:#2c5c40; --violet:#9b8cf2;
+    --sans:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
+    --mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;
   }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:70px}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.6;overflow-x:hidden}
+  a{color:inherit}
+  :focus-visible{outline:2px solid var(--amber);outline-offset:3px;border-radius:4px}
+  ::selection{background:var(--amber);color:#161208}
+  .skip{position:absolute;left:-999px;top:8px;background:var(--amber);color:#161208;padding:8px 14px;border-radius:6px;z-index:200}
+  .skip:focus{left:8px}
 
-  *{ box-sizing:border-box; }
-  html{ scroll-behavior:smooth; }
-  body{
-    margin:0;
-    background:var(--bg);
-    color:var(--text);
-    font-family:var(--sans);
-    line-height:1.55;
-    background-image:
-      linear-gradient(var(--line) 1px, transparent 1px),
-      linear-gradient(90deg, var(--line) 1px, transparent 1px);
-    background-size: 64px 64px;
-    background-attachment: fixed;
-    background-position: -1px -1px;
-  }
-  @media (prefers-reduced-motion: reduce){
-    html{ scroll-behavior:auto; }
-    *{ animation-duration:0.01ms !important; animation-iteration-count:1 !important; transition-duration:0.01ms !important; }
-  }
+  /* ambient background */
+  .ambient{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+  .ambient .grid{position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:64px 64px;opacity:.55;-webkit-mask-image:linear-gradient(to bottom,#000,transparent 70%);mask-image:linear-gradient(to bottom,#000,transparent 70%)}
+  .blob{position:absolute;border-radius:50%;filter:blur(100px);opacity:.26}
+  .b1{width:480px;height:480px;background:var(--amber);top:-170px;left:-120px;animation:d1 28s ease-in-out infinite}
+  .b2{width:420px;height:420px;background:var(--violet);top:30%;right:-120px;opacity:.16;animation:d2 34s ease-in-out infinite}
+  .b3{width:380px;height:380px;background:var(--green);bottom:-160px;left:20%;opacity:.14;animation:d1 30s ease-in-out infinite reverse}
+  @keyframes d1{50%{transform:translate(70px,50px)}} @keyframes d2{50%{transform:translate(-60px,40px)}}
 
-  a{ color:inherit; }
-  :focus-visible{ outline:2px solid var(--amber); outline-offset:3px; }
+  .wrap{max-width:1040px;margin:0 auto;padding:0 22px;position:relative;z-index:1}
 
-  .wrap{ max-width:1040px; margin:0 auto; padding:0 24px; }
+  /* nav */
+  .nav{position:sticky;top:0;z-index:50;background:rgba(14,17,23,.75);backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);border-bottom:1px solid var(--line)}
+  .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;letter-spacing:-.01em}
+  .brand svg{width:30px;height:30px}
+  .nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-size:14px}
+  .nav ul a{text-decoration:none;color:var(--muted)}
+  .nav ul a:hover{color:var(--ink)}
+  @media(max-width:760px){.nav ul{display:none}}
 
-  /* ---------- top status bar ---------- */
-  .statusbar{
-    position:sticky; top:0; z-index:50;
-    background:rgba(16,20,26,0.9);
-    backdrop-filter: blur(8px);
-    border-bottom:1px solid var(--line);
-  }
-  .statusbar-inner{
-    max-width:1040px; margin:0 auto; padding:14px 24px;
-    display:flex; align-items:center; justify-content:space-between;
-    font-family:var(--mono); font-size:12px; letter-spacing:0.02em; color:var(--muted);
-  }
-  .statusbar .dot{
-    display:inline-block; width:8px; height:8px; border-radius:50%;
-    background:var(--green); margin-right:8px; box-shadow:0 0 8px var(--green);
-    animation: blink 2.4s ease-in-out infinite;
-  }
-  @keyframes blink{ 0%,100%{opacity:1;} 50%{opacity:0.35;} }
-  .statusbar nav{ display:flex; gap:20px; }
-  .statusbar nav a{ text-decoration:none; color:var(--muted); }
-  .statusbar nav a:hover{ color:var(--amber); }
-  @media (max-width:640px){ .statusbar nav{ display:none; } }
+  /* glass */
+  .glass{background:var(--glass);border:1px solid var(--line);border-radius:16px;backdrop-filter:blur(16px) saturate(150%);-webkit-backdrop-filter:blur(16px) saturate(150%);box-shadow:inset 0 1px 0 rgba(255,255,255,.07),0 24px 40px -24px rgba(0,0,0,.7)}
 
-  /* ---------- hero / header panel ---------- */
-  header.hero{ padding:64px 0 32px; }
-  .panel-frame{
-    position:relative;
-    border:1px solid var(--line);
-    background:var(--panel);
-    border-radius:4px;
-    padding:36px 32px;
-  }
-  .panel-frame::before,.panel-frame::after,
-  .corner-tl,.corner-br{
-    content:''; position:absolute; width:14px; height:14px;
-    border-color:var(--amber); border-style:solid; opacity:0.7;
-  }
-  .panel-frame::before{ top:-1px; left:-1px; border-width:2px 0 0 2px; }
-  .panel-frame::after{ bottom:-1px; right:-1px; border-width:0 2px 2px 0; }
+  /* reveal only when JS is present so crawlers/no-JS see everything */
+  .js .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+  .js .reveal.in{opacity:1;transform:none}
 
-  .eyebrow{
-    font-family:var(--mono); font-size:12px; color:var(--amber);
-    letter-spacing:0.08em; text-transform:uppercase; margin:0 0 14px;
-    display:flex; align-items:center; gap:8px;
-  }
-  .eyebrow .bracket{ color:var(--dim); }
+  /* hero */
+  .hero{padding:58px 0 34px}
+  .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:22px;align-items:start}
+  @media(max-width:860px){.hero-grid{grid-template-columns:1fr}}
+  .hero-main{padding:34px 32px}
+  .badge{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--green);border:1px solid var(--green-d);background:rgba(82,192,127,.09);padding:5px 12px;border-radius:99px;margin:0 0 18px}
+  .badge i{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 8px var(--green);animation:pulse 2.4s ease-in-out infinite}
+  @keyframes pulse{50%{opacity:.35}}
+  h1{font-size:clamp(34px,6vw,56px);line-height:1.04;letter-spacing:-.03em;margin:0 0 12px;font-weight:800}
+  h1 span{background:linear-gradient(100deg,#fff 10%,var(--amber) 60%,var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .headline{font-size:clamp(17px,2.2vw,21px);color:#d5dae4;margin:0 0 14px;font-weight:500}
+  .lede{color:var(--muted);margin:0 0 24px;max-width:60ch}
+  .cta{display:flex;flex-wrap:wrap;gap:10px}
+  .btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;font-size:14px;padding:11px 18px;border-radius:10px;border:1px solid var(--line2);background:rgba(255,255,255,.04);color:var(--ink);transition:transform .18s,border-color .18s,box-shadow .18s;cursor:pointer;font-family:inherit}
+  .btn:hover{transform:translateY(-2px);border-color:var(--amber)}
+  .btn.primary{background:linear-gradient(120deg,var(--amber),#f7c48c);color:#161208;border-color:transparent}
+  .btn.primary:hover{box-shadow:0 12px 26px -10px rgba(240,168,104,.6)}
 
-  h1.name{
-    font-family:var(--mono); font-weight:800;
-    font-size:clamp(34px,6vw,58px);
-    margin:0 0 8px; letter-spacing:-0.02em; line-height:1.05;
-  }
-  .role-line{
-    font-size:clamp(15px,2vw,18px); color:var(--muted);
-    font-family:var(--sans); margin:0 0 26px;
-  }
-  .role-line strong{ color:var(--text); font-weight:600; }
+  /* verify card */
+  .verify{padding:24px}
+  .verify h2{font-size:15px;margin:0 0 4px}
+  .verify p.sub{font-size:13px;color:var(--muted);margin:0 0 14px}
+  .verify ul{list-style:none;margin:0;padding:0}
+  .verify li{border-top:1px solid var(--line)}
+  .verify li a{display:flex;justify-content:space-between;gap:10px;padding:11px 2px;text-decoration:none;font-size:14px}
+  .verify li a span:last-child{color:var(--muted);font-family:var(--mono);font-size:12px;overflow-wrap:anywhere;text-align:right}
+  .verify li a:hover span:first-child{color:var(--amber)}
+  .pulse-line{display:block;width:100%;height:46px;margin-top:14px}
+  .pulse-line path{stroke-dasharray:420;stroke-dashoffset:420;animation:draw 3.2s ease-out forwards}
+  @keyframes draw{to{stroke-dashoffset:0}}
 
-  .metrics-row{
-    display:grid; grid-template-columns:repeat(4,1fr); gap:1px;
-    background:var(--line); border:1px solid var(--line); border-radius:4px; overflow:hidden;
-    margin-bottom:26px;
-  }
-  .metric{ background:var(--panel-2); padding:14px 16px; }
-  .metric .k{ font-family:var(--mono); font-size:22px; font-weight:700; color:var(--amber); }
-  .metric .l{ font-family:var(--mono); font-size:10.5px; color:var(--dim); text-transform:uppercase; letter-spacing:0.06em; margin-top:4px; }
-  @media (max-width:640px){ .metrics-row{ grid-template-columns:repeat(2,1fr);} }
+  /* facts strip */
+  .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:6px 0 0}
+  .facts div{background:rgba(24,30,40,.7);padding:14px 16px}
+  .facts dt{font-size:12px;color:var(--dim);margin:0 0 2px}
+  .facts dd{margin:0;font-weight:600;font-size:15px}
+  @media(max-width:700px){.facts{grid-template-columns:repeat(2,1fr)}}
 
-  .cta-row{ display:flex; gap:12px; flex-wrap:wrap; }
-  .btn{
-    font-family:var(--mono); font-size:13px; text-decoration:none;
-    padding:11px 18px; border-radius:3px; border:1px solid var(--line);
-    display:inline-flex; align-items:center; gap:8px; transition:all .15s ease;
-  }
-  .btn-primary{ background:var(--amber); color:#161208; border-color:var(--amber); font-weight:700; }
-  .btn-primary:hover{ background:#f5bb85; }
-  .btn-ghost{ color:var(--text); }
-  .btn-ghost:hover{ border-color:var(--amber); color:var(--amber); }
+  /* sections */
+  section{padding:46px 0}
+  h2.sec{font-size:26px;letter-spacing:-.02em;margin:0 0 22px;display:flex;align-items:center;gap:14px}
+  h2.sec::after{content:'';flex:1;height:1px;background:linear-gradient(90deg,var(--line2),transparent)}
 
-  /* ---------- section chrome ---------- */
-  section{ padding:56px 0; }
-  .section-head{
-    display:flex; align-items:baseline; gap:12px; margin-bottom:28px;
-  }
-  .section-head .idx{ font-family:var(--mono); color:var(--amber-dim); font-size:13px; }
-  .section-head h2{
-    font-family:var(--mono); font-size:22px; margin:0; letter-spacing:-0.01em;
-  }
-  .section-head .rule{ flex:1; height:1px; background:var(--line); }
+  /* experience */
+  .job{padding:24px 26px;margin-bottom:16px}
+  .job header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;margin-bottom:12px}
+  .job h3{margin:0;font-size:19px}
+  .job .org{color:var(--amber);font-weight:600;font-size:15px}
+  .job time,.job .loc{font-family:var(--mono);font-size:12.5px;color:var(--muted)}
+  .job ul{margin:0;padding-left:20px;color:#ccd2dd;font-size:15px}
+  .job li{margin-bottom:7px}
+  .job .meta{display:flex;flex-direction:column;align-items:flex-end;gap:2px}
+  @media(max-width:600px){.job .meta{align-items:flex-start}}
 
-  /* ---------- about ---------- */
-  .about-panel{
-    border:1px solid var(--line); background:var(--panel); border-radius:4px;
-    padding:26px 28px; font-size:15.5px; color:#cdd3dd;
-  }
-  .about-panel .tag{
-    font-family:var(--mono); font-size:11px; color:var(--green);
-    border:1px solid var(--green-dim); background:rgba(79,180,119,0.08);
-    padding:3px 8px; border-radius:3px; margin-right:8px; display:inline-block; margin-bottom:14px;
-  }
+  /* skills */
+  .skills{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  @media(max-width:700px){.skills{grid-template-columns:1fr}}
+  .skill{padding:18px 20px}
+  .skill h3{font-size:14px;margin:0 0 10px;color:var(--amber);font-weight:700}
+  .skill ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:7px}
+  .skill li{font-size:13.5px;border:1px solid var(--line2);background:rgba(255,255,255,.035);padding:4px 11px;border-radius:8px}
 
-  /* ---------- experience / log ---------- */
-  .log{ border-left:2px solid var(--line); margin-left:6px; }
-  .log-entry{ position:relative; padding:0 0 40px 28px; }
-  .log-entry:last-child{ padding-bottom:4px; }
-  .log-entry::before{
-    content:''; position:absolute; left:-7px; top:4px;
-    width:12px; height:12px; border-radius:50%;
-    background:var(--bg); border:2px solid var(--amber);
-  }
-  .log-entry.current::before{ background:var(--green); border-color:var(--green); box-shadow:0 0 10px var(--green); }
-  .log-time{
-    font-family:var(--mono); font-size:11.5px; color:var(--dim);
-    text-transform:uppercase; letter-spacing:0.06em; margin-bottom:6px;
-    display:flex; gap:10px; align-items:center; flex-wrap:wrap;
-  }
-  .log-time .live{ color:var(--green); border:1px solid var(--green-dim); padding:1px 7px; border-radius:10px; font-size:10px; }
-  .log-role{ font-size:18px; font-weight:700; margin:2px 0 2px; }
-  .log-org{ font-family:var(--mono); font-size:13px; color:var(--amber); margin-bottom:12px; }
-  .log-entry ul{ margin:0; padding-left:20px; color:#c3cad6; font-size:14.5px; }
-  .log-entry li{ margin-bottom:7px; }
+  /* projects / edu */
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:760px){.two{grid-template-columns:1fr}}
+  .card{padding:22px 24px}
+  .card h3{margin:0 0 4px;font-size:17px}
+  .card .kicker{font-family:var(--mono);font-size:12px;color:var(--amber);margin:0 0 6px}
+  .card p{margin:0;color:#ccd2dd;font-size:14.5px}
+  .card .meta{font-size:13px;color:var(--muted);margin:0 0 8px}
+  .pill{display:inline-block;margin-top:10px;font-family:var(--mono);font-size:12px;color:var(--amber);border:1px solid var(--amber-d);padding:2px 10px;border-radius:99px}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;list-style:none;padding:0}
+  .tags li{font-family:var(--mono);font-size:11.5px;color:var(--muted);border:1px solid var(--line);padding:2px 8px;border-radius:6px}
 
-  /* ---------- skills grid (service status) ---------- */
-  .svc-grid{ display:grid; grid-template-columns:repeat(2,1fr); gap:14px; }
-  @media (max-width:640px){ .svc-grid{ grid-template-columns:1fr; } }
-  .svc{
-    border:1px solid var(--line); background:var(--panel); border-radius:4px; padding:16px 18px;
-  }
-  .svc-top{ display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; }
-  .svc-name{ font-family:var(--mono); font-size:13px; font-weight:600; letter-spacing:0.02em; }
-  .svc-status{ font-family:var(--mono); font-size:10px; color:var(--green); display:flex; align-items:center; gap:6px; }
-  .svc-status .dot{ width:6px; height:6px; border-radius:50%; background:var(--green); }
-  .svc-items{ display:flex; flex-wrap:wrap; gap:6px; margin-bottom:12px; }
-  .svc-items span{
-    font-family:var(--mono); font-size:11px; color:#c3cad6;
-    border:1px solid var(--line); background:var(--panel-2);
-    padding:3px 8px; border-radius:3px;
-  }
-  .bar-track{ height:5px; background:var(--panel-2); border-radius:3px; overflow:hidden; }
-  .bar-fill{ height:100%; background:linear-gradient(90deg,var(--amber-dim),var(--amber)); border-radius:3px; }
+  /* speed cubing timer */
+  .cube{padding:28px;display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:center}
+  @media(max-width:760px){.cube{grid-template-columns:1fr}}
+  .cube h3{margin:0 0 8px;font-size:20px}
+  .cube p{margin:0;color:var(--muted);font-size:15px}
+  .timer-box{text-align:center}
+  .scramble{font-family:var(--mono);font-size:13px;color:var(--muted);min-height:2.6em;margin:0 0 12px;letter-spacing:.02em}
+  .timer{display:block;width:100%;font-family:var(--mono);font-weight:700;font-size:clamp(44px,9vw,68px);color:var(--ink);background:rgba(0,0,0,.28);border:1px solid var(--line2);border-radius:14px;padding:18px 10px;cursor:pointer;transition:color .12s,border-color .12s;-webkit-user-select:none;user-select:none;touch-action:manipulation}
+  .timer.ready{color:var(--green);border-color:var(--green)}
+  .timer.hold{color:#e06b5f;border-color:#e06b5f}
+  .timer-hint{font-size:12.5px;color:var(--dim);margin:10px 0 0}
+  .times{font-family:var(--mono);font-size:12.5px;color:var(--muted);margin:10px 0 0;min-height:1.4em}
 
-  /* languages */
-  .lang-list{ margin-top:14px; }
-  .lang-row{ display:flex; align-items:center; gap:12px; margin-bottom:10px; font-family:var(--mono); font-size:12.5px; }
-  .lang-row .name{ width:70px; color:var(--muted); flex-shrink:0; }
-  .lang-row .bar-track{ flex:1; }
+  /* contact */
+  .contact{padding:30px 30px}
+  .contact p{color:var(--muted);margin:0 0 20px;max-width:56ch}
+  .contact ul{list-style:none;margin:0;padding:0}
+  .contact li{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 0;border-top:1px solid var(--line)}
+  .contact li a{text-decoration:none;font-weight:600;overflow-wrap:anywhere}
+  .contact li a:hover{color:var(--amber)}
+  .contact li small{display:block;color:var(--dim);font-weight:400;font-size:12px;font-family:var(--mono)}
+  .copy{font-family:var(--mono);font-size:12px;color:var(--muted);background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:8px;padding:6px 12px;cursor:pointer}
+  .copy:hover{color:var(--amber);border-color:var(--amber)}
+  footer{padding:30px 0 60px;color:var(--dim);font-size:13px;text-align:center}
+  .toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,16px);background:rgba(20,26,34,.95);border:1px solid var(--green-d);color:var(--green);font-size:13px;padding:9px 16px;border-radius:99px;opacity:0;transition:.25s;z-index:99;pointer-events:none}
+  .toast.show{opacity:1;transform:translate(-50%,0)}
 
-  /* ---------- education / certs ---------- */
-  .grid-2{ display:grid; grid-template-columns:1fr 1fr; gap:20px; }
-  @media (max-width:760px){ .grid-2{ grid-template-columns:1fr; } }
-  .card{
-    border:1px solid var(--line); background:var(--panel); border-radius:4px; padding:20px 22px;
-  }
-  .card h3{ font-size:15.5px; margin:0 0 4px; }
-  .card .meta{ font-family:var(--mono); font-size:11.5px; color:var(--dim); margin-bottom:10px; }
-  .card p{ margin:0; font-size:13.5px; color:#c3cad6; }
-  .score-pill{
-    display:inline-block; margin-top:10px; font-family:var(--mono); font-size:11px;
-    color:var(--amber); border:1px solid var(--amber-dim); padding:2px 8px; border-radius:10px;
-  }
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.pulse-line path{stroke-dashoffset:0}}
 
-  /* ---------- projects ---------- */
-  .proj-grid{ display:grid; grid-template-columns:1fr 1fr; gap:20px; }
-  @media (max-width:760px){ .proj-grid{ grid-template-columns:1fr; } }
-  .proj{
-    border:1px solid var(--line); background:var(--panel); border-radius:4px;
-    padding:22px; display:flex; flex-direction:column; gap:10px;
+  /* print: a clean one-column résumé straight from the page */
+  @media print{
+    body{background:#fff;color:#000;font-size:11pt}
+    .ambient,.nav,.cta,.cube-section,.copy,.toast,.pulse-line,.skip{display:none!important}
+    .glass{background:none;border:none;box-shadow:none;backdrop-filter:none;padding:0!important}
+    .js .reveal{opacity:1!important;transform:none!important}
+    h1 span{color:#000;background:none}
+    .job .org,.skill h3,.card .kicker,.pill{color:#000}
+    .job time,.job .loc,.lede,.verify p.sub,.facts dt{color:#333}
+    a{text-decoration:none}
+    section{padding:14px 0;break-inside:avoid-page}
   }
-  .proj .label{ font-family:var(--mono); font-size:10.5px; color:var(--amber); text-transform:uppercase; letter-spacing:0.08em; }
-  .proj h3{ margin:0; font-size:17px; }
-  .proj p{ margin:0; font-size:13.5px; color:#c3cad6; flex:1; }
-  .proj .stack{ display:flex; gap:6px; flex-wrap:wrap; }
-  .proj .stack span{ font-family:var(--mono); font-size:10.5px; color:var(--dim); border:1px solid var(--line); padding:2px 7px; border-radius:3px; }
-
-  /* ---------- footer / endpoints ---------- */
-  footer{ padding:60px 0 80px; }
-  .endpoints{
-    border:1px solid var(--line); background:var(--panel); border-radius:4px; padding:30px 32px;
-  }
-  .endpoints h2{ font-family:var(--mono); font-size:20px; margin:0 0 6px; }
-  .endpoints .sub{ color:var(--muted); font-size:14px; margin-bottom:24px; }
-  .endpoint-list{ display:flex; flex-direction:column; gap:0; }
-  .endpoint{
-    display:flex; align-items:center; justify-content:space-between;
-    padding:14px 0; border-top:1px solid var(--line); text-decoration:none; color:var(--text);
-    font-family:var(--mono); font-size:13.5px; transition:padding-left .15s ease;
-  }
-  .endpoint:first-child{ border-top:none; }
-  .endpoint:hover{ padding-left:8px; color:var(--amber); }
-  .endpoint .verb{ color:var(--green); margin-right:12px; font-weight:700; }
-  .endpoint .arrow{ color:var(--dim); }
-  .foot-note{ text-align:center; font-family:var(--mono); font-size:11px; color:var(--dim); margin-top:36px; }
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="ambient" aria-hidden="true"><div class="grid"></div><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
 
-<div class="statusbar">
-  <div class="statusbar-inner">
-    <span><span class="dot" aria-hidden="true"></span>SYSTEM: WASIM_AKTHAR &nbsp;•&nbsp; STATUS: <span id="statusText">AVAILABLE</span></span>
-    <nav>
-      <a href="#about">about</a>
-      <a href="#experience">experience</a>
-      <a href="#skills">skills</a>
-      <a href="#education">education</a>
-      <a href="#projects">projects</a>
-      <a href="#contact">contact</a>
-    </nav>
+<nav class="nav" aria-label="Primary">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Wasim Akthar, home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="9" fill="#171d26" stroke="#f0a868" stroke-width="1.5"/><text x="16" y="21.5" text-anchor="middle" font-family="Inter,sans-serif" font-weight="800" font-size="14" fill="#f0a868">WA</text></svg>
+      Wasim Akthar
+    </a>
+    <ul>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#beyond">Beyond code</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
   </div>
-</div>
+</nav>
 
-<div class="wrap">
+<main id="main" class="wrap">
 
-  <header class="hero">
-    <div class="panel-frame">
-      <p class="eyebrow"><span class="bracket">[</span>service_profile<span class="bracket">]</span></p>
-      <h1 class="name">WASIM AKTHAR</h1>
-      <p class="role-line">Angular Developer building <strong>enterprise monitoring platforms</strong> — MEAN Stack · TypeScript · REST APIs</p>
-
-      <div class="metrics-row">
-        <div class="metric"><div class="k">3+</div><div class="l">years experience</div></div>
-        <div class="metric"><div class="k">2</div><div class="l">companies</div></div>
-        <div class="metric"><div class="k">1</div><div class="l">core platform (Cloudmon)</div></div>
-        <div class="metric"><div class="k" id="uptimeCounter">00:00:00</div><div class="l">session uptime</div></div>
-      </div>
-
-      <div class="cta-row">
-        <a class="btn btn-primary" href="mailto:wasimakthar.work@gmail.com">↗ Email me</a>
-        <a class="btn btn-ghost" href="https://www.linkedin.com/in/wasimakthar" target="_blank" rel="noopener">LinkedIn ↗</a>
-        <a class="btn btn-ghost" href="tel:+919884387746">📞 9884387746</a>
-      </div>
-    </div>
-  </header>
-
-  <section id="about">
-    <div class="section-head"><span class="idx">01</span><h2>about</h2><div class="rule"></div></div>
-    <div class="about-panel">
-      <span class="tag">● online</span>
-      <p>Angular Developer with 3+ years building enterprise web applications using Angular, TypeScript, JavaScript, Node.js and REST APIs. Focused on reusable UI components, backend integration, complex data-driven forms, and troubleshooting production issues at scale. Deep, sustained experience on <strong style="color:#e7eaf0">Cloudmon</strong> — an enterprise IT monitoring platform — working across monitoring modules, APIs, dashboards, and reporting features.</p>
-    </div>
-  </section>
-
-  <section id="experience">
-    <div class="section-head"><span class="idx">02</span><h2>experience_log</h2><div class="rule"></div></div>
-    <div class="log">
-
-      <div class="log-entry current">
-        <div class="log-time">05/2025 — PRESENT <span class="live">live</span> · Chennai</div>
-        <div class="log-role">Software Engineer</div>
-        <div class="log-org">Cloudmon</div>
-        <ul>
-          <li>Developed enterprise Angular applications for Cloudmon, building reusable UI modules across monitoring, configuration, reporting, and management features.</li>
-          <li>Designed reusable Angular components, services, forms, tables, dashboards, and data-driven interfaces using TypeScript, RxJS, HTML and CSS.</li>
-          <li>Integrated Angular applications with RESTful backend APIs for metrics, alarms, outages, reports, and permissions.</li>
-          <li>Built complex Angular reactive forms with dynamic controls, Signals, and API-driven validation for monitoring configurations.</li>
-          <li>Built reusable shared/core components following modular, standalone Angular architecture to improve maintainability.</li>
-          <li>Developed data-driven dashboards, widgets, and metric visualizations for infrastructure and application monitoring data.</li>
-          <li>Troubleshot Angular UI, routing, forms, API integration, rendering, and lazy-loading issues across the application.</li>
-          <li>Used Git/GitHub workflows and AI-assisted tools to improve code quality, reviews, and CI/CD processes.</li>
-          <li>Built and maintained consumer-facing websites for Veryx Technologies and Cloudmon on Webflow, with a focus on SEO.</li>
-        </ul>
-      </div>
-
-      <div class="log-entry">
-        <div class="log-time">02/2023 — 05/2025 · Chennai, India</div>
-        <div class="log-role">Software Engineer</div>
-        <div class="log-org">Veryx Technologies Pvt Ltd</div>
-        <ul>
-          <li>Developed and maintained Angular/Node.js components for Cloudmon, contributing to enterprise monitoring and management functionality.</li>
-          <li>Built reusable frontend modules and integrated Angular interfaces with backend REST APIs.</li>
-          <li>Implemented UI features, forms, tables, reports, and monitoring workflows based on functional requirements.</li>
-          <li>Investigated application issues and collaborated with the team to troubleshoot and deliver fixes.</li>
-          <li>Worked with Git/GitLab in an agile software development environment.</li>
-        </ul>
-      </div>
-
-      <div class="log-entry">
-        <div class="log-time">11/2020 — 02/2021</div>
-        <div class="log-role">Software Developer Intern</div>
-        <div class="log-org">Dr. A.P.J Abdul Kalam Centre of Excellency</div>
-        <ul>
-          <li>Designed the Nose Pin mechanism of RUSTOM-2, an unmanned aerial vehicle (UAV) developed by D.R.D.O.</li>
-        </ul>
-      </div>
-
-    </div>
-  </section>
-
-  <section id="skills">
-    <div class="section-head"><span class="idx">03</span><h2>service_status</h2><div class="rule"></div></div>
-    <div class="svc-grid">
-
-      <div class="svc">
-        <div class="svc-top"><span class="svc-name">FRONTEND</span><span class="svc-status"><span class="dot"></span>operational</span></div>
-        <div class="svc-items"><span>Angular</span><span>TypeScript</span><span>JavaScript</span><span>HTML5</span><span>CSS3</span><span>RxJS</span></div>
-        <div class="bar-track"><div class="bar-fill" style="width:92%"></div></div>
-      </div>
-
-      <div class="svc">
-        <div class="svc-top"><span class="svc-name">BACKEND &amp; DATABASE</span><span class="svc-status"><span class="dot"></span>operational</span></div>
-        <div class="svc-items"><span>Node.js</span><span>REST APIs</span><span>MongoDB</span></div>
-        <div class="bar-track"><div class="bar-fill" style="width:68%"></div></div>
-      </div>
-
-      <div class="svc">
-        <div class="svc-top"><span class="svc-name">TOOLS</span><span class="svc-status"><span class="dot"></span>operational</span></div>
-        <div class="svc-items"><span>Git</span><span>GitHub</span><span>GitLab</span></div>
-        <div class="bar-track"><div class="bar-fill" style="width:90%"></div></div>
-      </div>
-
-      <div class="svc">
-        <div class="svc-top"><span class="svc-name">OPERATING SYSTEMS</span><span class="svc-status"><span class="dot"></span>operational</span></div>
-        <div class="svc-items"><span>Linux</span><span>Ubuntu</span><span>CentOS</span><span>RHEL</span></div>
-        <div class="bar-track"><div class="bar-fill" style="width:88%"></div></div>
-      </div>
-
-      <div class="svc">
-        <div class="svc-top"><span class="svc-name">NETWORKING</span><span class="svc-status"><span class="dot"></span>operational</span></div>
-        <div class="svc-items"><span>SNMP</span><span>Netflow</span></div>
-        <div class="bar-track"><div class="bar-fill" style="width:42%"></div></div>
-      </div>
-
-      <div class="svc">
-        <div class="svc-top"><span class="svc-name">SCRIPTING</span><span class="svc-status"><span class="dot"></span>operational</span></div>
-        <div class="svc-items"><span>PowerShell</span><span>Bash</span><span>Python</span></div>
-        <div class="bar-track"><div class="bar-fill" style="width:82%"></div></div>
-      </div>
-
-      <div class="svc">
-        <div class="svc-top"><span class="svc-name">PROGRAMMING LANGUAGES</span><span class="svc-status"><span class="dot"></span>operational</span></div>
-        <div class="svc-items"><span>Java</span><span>C</span><span>C++</span></div>
-        <div class="bar-track"><div class="bar-fill" style="width:44%"></div></div>
-      </div>
-
-      <div class="svc">
-        <div class="svc-top"><span class="svc-name">LANGUAGES</span><span class="svc-status"><span class="dot"></span>operational</span></div>
-        <div class="lang-list">
-          <div class="lang-row"><span class="name">English</span><div class="bar-track"><div class="bar-fill" style="width:95%"></div></div></div>
-          <div class="lang-row"><span class="name">Tamil</span><div class="bar-track"><div class="bar-fill" style="width:90%"></div></div></div>
-          <div class="lang-row"><span class="name">Hindi</span><div class="bar-track"><div class="bar-fill" style="width:55%"></div></div></div>
-          <div class="lang-row"><span class="name">Japanese</span><div class="bar-track"><div class="bar-fill" style="width:25%"></div></div></div>
+  <header class="hero" id="top">
+    <div class="hero-grid">
+      <div class="hero-main glass reveal">
+        <h1>Wasim <span>Akthar</span></h1>
+        <p class="headline">Angular Developer &middot; MEAN Stack &middot; TypeScript &middot; REST APIs</p>
+        <p class="lede">I build the screens people watch when systems matter: monitoring dashboards, complex reactive forms and API-driven workflows. 3+ years of enterprise Angular work on the Cloudmon IT monitoring platform, based in Chennai, India.</p>
+        <div class="cta">
+          <a class="btn primary" href="mailto:wasimakthar.work@gmail.com">Email me</a>
+          <a class="btn" href="./Wasim_Akthar_Resume_ATS.docx" download>Download résumé</a>
+          <a class="btn" href="https://www.linkedin.com/in/wasimakthar" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="https://github.com/wasim-akthar" target="_blank" rel="noopener">GitHub</a>
         </div>
       </div>
 
+      <aside class="verify glass reveal" aria-labelledby="verify-h" style="transition-delay:.1s">
+        <h2 id="verify-h">Check me out</h2>
+        <p class="sub">Everything on this page matches these public profiles.</p>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/wasimakthar" target="_blank" rel="noopener"><span>LinkedIn</span><span>in/wasimakthar</span></a></li>
+          <li><a href="https://github.com/wasim-akthar" target="_blank" rel="noopener"><span>GitHub</span><span>wasim-akthar</span></a></li>
+          <li><a href="mailto:wasimakthar.work@gmail.com"><span>Email</span><span>wasimakthar.work@gmail.com</span></a></li>
+          <li><a href="tel:+919884387746"><span>Phone</span><span>+91 98843 87746</span></a></li>
+        </ul>
+        <svg class="pulse-line" viewBox="0 0 300 46" fill="none" aria-hidden="true"><path d="M0 28h70l10-18 14 34 12-26 8 10h186" stroke="#52c07f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </aside>
+    </div>
+
+    <dl class="facts reveal" style="margin-top:22px">
+      <div><dt>Experience</dt><dd>3+ years (since Feb 2023)</dd></div>
+      <div><dt>Core platform</dt><dd>Cloudmon (IT monitoring)</dd></div>
+      <div><dt>Location</dt><dd>Chennai, India</dd></div>
+      <div><dt>Languages</dt><dd>English, Tamil, Hindi, Japanese</dd></div>
+    </dl>
+  </header>
+
+  <section id="about" aria-labelledby="about-h">
+    <h2 class="sec" id="about-h">About</h2>
+    <div class="glass reveal" style="padding:26px 28px">
+      <p style="margin:0;font-size:16px;color:#d3d8e2">Angular Developer with 3+ years of experience building enterprise web applications using Angular, TypeScript, JavaScript, Node.js and REST APIs. Experienced in developing reusable UI components, integrating backend services, implementing complex forms and data-driven interfaces, troubleshooting production issues, and contributing to scalable monitoring applications. Strong experience working on Cloudmon, an enterprise IT monitoring platform, across multiple monitoring modules, APIs, dashboards and reporting features.</p>
     </div>
   </section>
 
-  <section id="education">
-    <div class="section-head"><span class="idx">04</span><h2>education</h2><div class="rule"></div></div>
-    <div class="grid-2">
-      <div class="card">
-        <h3>B.Tech — Computer Science &amp; Engineering</h3>
-        <div class="meta">Dr. M.G.R Educational And Research Institute · 2019–2023</div>
-        <p>Undergraduate degree in Computer Science and Engineering.</p>
-        <span class="score-pill">85%</span>
-      </div>
-      <div class="card">
-        <h3>HSC</h3>
-        <div class="meta">Kumaran Asan Memorial Higher Secondary School · 2016–2018</div>
-        <p>Higher Secondary Certificate.</p>
-        <span class="score-pill">61%</span>
-      </div>
-      <div class="card">
-        <h3>SSLC</h3>
-        <div class="meta">Asan Memorial Senior Secondary School · 2015</div>
-        <p>Secondary School Leaving Certificate.</p>
-        <span class="score-pill">88%</span>
-      </div>
-      <div class="card">
-        <h3>Certificates</h3>
-        <div class="meta">Selected recognitions</div>
-        <p><strong>Attendance Marking System Using AI</strong> — presented at AICTE Sponsored First ICCODS 2020, PSR Engineering College.<br><br>
-        <strong>Event Organizer</strong> — managed and organized college symposium Techastra'22.<br><br>
-        <strong>OOPS in C++</strong> — completed via Great Learning.</p>
-      </div>
+  <section id="experience" aria-labelledby="exp-h">
+    <h2 class="sec" id="exp-h">Work experience</h2>
+
+    <article class="job glass reveal">
+      <header>
+        <div><h3>Software Engineer</h3><div class="org">Cloudmon</div></div>
+        <div class="meta"><time datetime="2025-05">05/2025</time> – <time datetime="2026-08">08/2026</time><span class="loc">Chennai</span></div>
+      </header>
+      <ul>
+        <li>Developed enterprise Angular applications for Cloudmon, an IT monitoring platform, building reusable UI modules across monitoring, configuration, reporting and management features.</li>
+        <li>Designed and implemented reusable Angular components, services, forms, tables, dashboards and data-driven interfaces using TypeScript, RxJS, HTML and CSS.</li>
+        <li>Integrated Angular applications with RESTful backend APIs for monitoring configuration, metrics, alarms, outages, reports, permissions and other application workflows.</li>
+        <li>Developed complex Angular reactive forms with dynamic controls, Signals, validation and API-driven behavior for enterprise monitoring configurations.</li>
+        <li>Built reusable shared and core components following modular and standalone Angular architecture, improving maintainability and consistency across the application.</li>
+        <li>Developed data-driven dashboards, widgets and metric visualizations for presenting infrastructure and application monitoring data.</li>
+        <li>Troubleshot and resolved Angular UI, routing, forms, API integration, component rendering, lazy-loading and runtime issues across the application.</li>
+        <li>Tested application features, validated API integrations and performed regression testing to ensure reliable feature delivery.</li>
+        <li>Used Git/GitHub-based development workflows and AI-assisted tools to improve code quality, code reviews, development efficiency and CI/CD processes.</li>
+        <li>Developed and maintained consumer-facing websites for Veryx Technologies and Cloudmon using Webflow, with a focus on SEO performance.</li>
+      </ul>
+    </article>
+
+    <article class="job glass reveal">
+      <header>
+        <div><h3>Software Engineer</h3><div class="org">Veryx Technologies Pvt Ltd</div></div>
+        <div class="meta"><time datetime="2023-02">02/2023</time> – <time datetime="2025-05">05/2025</time><span class="loc">Chennai, India</span></div>
+      </header>
+      <ul>
+        <li>Developed and maintained Angular/Node.js components for Cloudmon, contributing to enterprise monitoring and management functionality.</li>
+        <li>Built reusable frontend modules and integrated Angular interfaces with backend REST APIs.</li>
+        <li>Implemented UI features, forms, tables, reports and monitoring workflows based on functional requirements.</li>
+        <li>Investigated application issues and collaborated with team members to troubleshoot and deliver fixes.</li>
+        <li>Worked with Git/GitLab and participated in an agile software development environment.</li>
+      </ul>
+    </article>
+
+    <article class="job glass reveal">
+      <header>
+        <div><h3>Software Developer Intern</h3><div class="org">Dr. A.P.J Abdul Kalam Centre of Excellency</div></div>
+        <div class="meta"><time datetime="2020-11">11/2020</time> – <time datetime="2021-02">02/2021</time></div>
+      </header>
+      <ul>
+        <li>Worked as a Software Developer Intern designing the Nose Pin mechanism of RUSTOM-2, an UAV of D.R.D.O.</li>
+      </ul>
+    </article>
+  </section>
+
+  <section id="skills" aria-labelledby="skills-h">
+    <h2 class="sec" id="skills-h">Skills</h2>
+    <div class="skills">
+      <div class="skill glass reveal"><h3>Frontend</h3><ul><li>Angular</li><li>TypeScript</li><li>JavaScript</li><li>HTML5</li><li>CSS3</li><li>RxJS</li></ul></div>
+      <div class="skill glass reveal"><h3>Backend &amp; Database</h3><ul><li>Node.js</li><li>REST APIs</li><li>MongoDB</li><li>MySQL</li><li>PostgreSQL</li></ul></div>
+      <div class="skill glass reveal"><h3>Tools</h3><ul><li>Git</li><li>GitHub</li><li>GitLab</li><li>JIRA</li></ul></div>
+      <div class="skill glass reveal"><h3>Operating systems</h3><ul><li>Linux</li><li>Ubuntu</li><li>CentOS</li><li>RHEL</li></ul></div>
+      <div class="skill glass reveal"><h3>Networking</h3><ul><li>SNMP</li><li>Netflow</li></ul></div>
+      <div class="skill glass reveal"><h3>Scripting languages</h3><ul><li>PowerShell</li><li>Bash</li><li>Python</li></ul></div>
+      <div class="skill glass reveal"><h3>Programming languages</h3><ul><li>Python</li><li>Java</li><li>C</li><li>C++</li></ul></div>
+      <div class="skill glass reveal"><h3>Spoken languages</h3><ul><li>English</li><li>Tamil</li><li>Hindi</li><li>Japanese</li></ul></div>
     </div>
   </section>
 
-  <section id="projects">
-    <div class="section-head"><span class="idx">05</span><h2>projects</h2><div class="rule"></div></div>
-    <div class="proj-grid">
-      <div class="proj">
-        <span class="label">Machine Learning</span>
+  <section id="projects" aria-labelledby="proj-h">
+    <h2 class="sec" id="proj-h">Projects</h2>
+    <div class="two">
+      <article class="card glass reveal">
+        <p class="kicker">Machine learning</p>
         <h3>URL Authenticity Detection</h3>
-        <p>A phishing website detection tool that classifies URLs as legitimate or malicious, built in Jupyter Notebook and deployed with Flask.</p>
-        <div class="stack"><span>Python</span><span>Jupyter</span><span>Flask</span><span>ML</span></div>
-      </div>
-      <div class="proj">
-        <span class="label">Frontend / E-commerce</span>
+        <p>A phishing website detection tool made with Jupyter Notebook and hosted using Flask.</p>
+        <ul class="tags"><li>Python</li><li>Jupyter</li><li>Flask</li><li>Machine learning</li></ul>
+      </article>
+      <article class="card glass reveal">
+        <p class="kicker">Frontend</p>
         <h3>Fruitkha</h3>
-        <p>A sample e-commerce project built to practice Angular fundamentals — templates, services, and reusable learning components.</p>
-        <div class="stack"><span>Angular</span><span>TypeScript</span><span>REST</span></div>
+        <p>A sample e-commerce project made for learning templates, services and other fundamental concepts in Angular.</p>
+        <ul class="tags"><li>Angular</li><li>TypeScript</li></ul>
+      </article>
+    </div>
+    <p style="margin:14px 0 0;color:var(--muted);font-size:14px">More code on <a href="https://github.com/wasim-akthar" target="_blank" rel="noopener" style="color:var(--amber)">github.com/wasim-akthar</a>.</p>
+  </section>
+
+  <section id="education" aria-labelledby="edu-h">
+    <h2 class="sec" id="edu-h">Education &amp; certificates</h2>
+    <div class="two">
+      <article class="card glass reveal">
+        <h3>B.Tech, Computer Science &amp; Engineering</h3>
+        <p class="meta">Dr. M.G.R Educational And Research Institute &middot; 2019 – 2023</p>
+        <span class="pill">85%</span>
+      </article>
+      <article class="card glass reveal">
+        <h3>HSC</h3>
+        <p class="meta">Kumaran Asan Memorial Higher Secondary School &middot; 2016 – 2018</p>
+        <span class="pill">61%</span>
+      </article>
+      <article class="card glass reveal">
+        <h3>SSLC</h3>
+        <p class="meta">Asan Memorial Senior Secondary School &middot; 2015</p>
+        <span class="pill">88%</span>
+      </article>
+      <article class="card glass reveal">
+        <h3>Certificates</h3>
+        <p><strong>Attendance Marking System Using AI</strong> – presented this research paper at the AICTE Sponsored First ICCODS 2020, PSR Engineering College.</p>
+        <p style="margin-top:8px"><strong>Event Organizer</strong> – managed and organized the college symposium Techastra'22.</p>
+        <p style="margin-top:8px"><strong>OOPS in C++</strong> – learned OOPS in C++ with Great Learning.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="beyond" class="cube-section" aria-labelledby="beyond-h">
+    <h2 class="sec" id="beyond-h">Beyond code</h2>
+    <div class="cube glass reveal">
+      <div>
+        <h3>I solve Rubik's cubes against the clock</h3>
+        <p>Speed cubing is my hobby, along with learning more programming every week. Try the timer: hold the button (or Space) until it turns green, release to start, press again to stop.</p>
+      </div>
+      <div class="timer-box">
+        <p class="scramble" id="scramble" aria-live="polite">Scramble loading…</p>
+        <button class="timer" id="timer" type="button" aria-label="Cube timer. Hold until green, release to start, press again to stop.">0.00</button>
+        <p class="timer-hint" id="hint">Hold to arm</p>
+        <p class="times" id="times"></p>
       </div>
     </div>
   </section>
 
-  <footer id="contact">
-    <div class="endpoints">
-      <h2>/contact</h2>
-      <div class="sub">Reach out on any of the endpoints below.</div>
-      <div class="endpoint-list">
-        <a class="endpoint" href="mailto:wasimakthar.work@gmail.com">
-          <span><span class="verb">GET</span>/email</span>
-          <span>wasimakthar.work@gmail.com <span class="arrow">→</span></span>
-        </a>
-        <a class="endpoint" href="tel:+919884387746">
-          <span><span class="verb">GET</span>/phone</span>
-          <span>+91 98843 87746 <span class="arrow">→</span></span>
-        </a>
-        <a class="endpoint" href="https://www.linkedin.com/in/wasimakthar" target="_blank" rel="noopener">
-          <span><span class="verb">GET</span>/linkedin</span>
-          <span>linkedin.com/in/wasimakthar <span class="arrow">→</span></span>
-        </a>
-      </div>
+  <section id="contact" aria-labelledby="contact-h">
+    <h2 class="sec" id="contact-h">Contact</h2>
+    <div class="contact glass reveal">
+      <p>I'm open to Angular and full-stack roles. Email is the quickest way to reach me; the same details are on my résumé.</p>
+      <ul>
+        <li><div><a href="mailto:wasimakthar.work@gmail.com">wasimakthar.work@gmail.com</a><small>Email</small></div><button class="copy" type="button" data-copy="wasimakthar.work@gmail.com">Copy</button></li>
+        <li><div><a href="tel:+919884387746">+91 98843 87746</a><small>Phone</small></div><button class="copy" type="button" data-copy="+919884387746">Copy</button></li>
+        <li><div><a href="https://www.linkedin.com/in/wasimakthar" target="_blank" rel="noopener">linkedin.com/in/wasimakthar</a><small>LinkedIn</small></div><button class="copy" type="button" data-copy="https://www.linkedin.com/in/wasimakthar">Copy</button></li>
+        <li><div><a href="https://github.com/wasim-akthar" target="_blank" rel="noopener">github.com/wasim-akthar</a><small>GitHub</small></div><button class="copy" type="button" data-copy="https://github.com/wasim-akthar">Copy</button></li>
+      </ul>
     </div>
-    <div class="foot-note">© <span id="year"></span> WASIM AKTHAR — built with Angular-grade attention to detail.</div>
-  </footer>
+  </section>
+</main>
 
-</div>
+<footer class="wrap">© <span id="yr">2026</span> Wasim Akthar · Chennai, India</footer>
+<div class="toast" id="toast" role="status"></div>
 
 <script>
-  document.getElementById('year').textContent = new Date().getFullYear();
+  document.getElementById('yr').textContent = new Date().getFullYear();
 
-  // session uptime counter
-  (function(){
-    var start = Date.now();
-    var el = document.getElementById('uptimeCounter');
-    function pad(n){ return String(n).padStart(2,'0'); }
-    function tick(){
-      var diff = Math.floor((Date.now() - start) / 1000);
-      var h = Math.floor(diff / 3600);
-      var m = Math.floor((diff % 3600) / 60);
-      var s = diff % 60;
-      el.textContent = pad(h) + ':' + pad(m) + ':' + pad(s);
+  // reveal on scroll (content is visible by default without JS)
+  var els = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: 0.12 });
+    els.forEach(function (el) { io.observe(el); });
+  } else { els.forEach(function (el) { el.classList.add('in'); }); }
+
+  // copy to clipboard
+  var toast = document.getElementById('toast'), tt;
+  function say(msg) { toast.textContent = msg; toast.classList.add('show'); clearTimeout(tt); tt = setTimeout(function () { toast.classList.remove('show'); }, 1800); }
+  document.querySelectorAll('.copy').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var v = b.getAttribute('data-copy');
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(v).then(function () { say('Copied ' + v); }, function () { say('Copy failed. Select the text instead.'); });
+      } else { say('Copy not supported. Select the text instead.'); }
+    });
+  });
+
+  // speed-cubing timer
+  (function () {
+    var timer = document.getElementById('timer'), hint = document.getElementById('hint'),
+        scr = document.getElementById('scramble'), list = document.getElementById('times');
+    var state = 'idle', holdAt = 0, start = 0, raf = 0, solves = [], armTimeout;
+
+    function scramble() {
+      var faces = ['R', 'L', 'U', 'D', 'F', 'B'], mods = ['', "'", '2'], out = [];
+      var axis = { R: 0, L: 0, U: 1, D: 1, F: 2, B: 2 };
+      while (out.length < 20) {
+        var f = faces[Math.floor(Math.random() * 6)], n = out.length;
+        if (n && out[n - 1][0] === f) continue;
+        if (n > 1 && axis[out[n - 1][0]] === axis[f] && axis[out[n - 2][0]] === axis[f]) continue;
+        out.push(f + mods[Math.floor(Math.random() * 3)]);
+      }
+      scr.textContent = out.join(' ');
     }
-    tick();
-    setInterval(tick, 1000);
+    function fmt(ms) { return (ms / 1000).toFixed(2); }
+    function tick() { timer.textContent = fmt(performance.now() - start); raf = requestAnimationFrame(tick); }
+    function press() {
+      if (state === 'running') {
+        cancelAnimationFrame(raf);
+        var t = performance.now() - start; timer.textContent = fmt(t);
+        solves.unshift(t); solves = solves.slice(0, 5);
+        var best = Math.min.apply(null, solves);
+        list.textContent = 'Best ' + fmt(best) + 's · Last: ' + solves.map(fmt).join(', ');
+        state = 'idle'; hint.textContent = 'Hold to arm for the next solve'; scramble(); return;
+      }
+      if (state === 'idle') {
+        state = 'holding'; holdAt = performance.now(); timer.classList.add('hold'); timer.textContent = '0.00'; hint.textContent = 'Keep holding…';
+        armTimeout = setTimeout(function () { if (state === 'holding') { state = 'armed'; timer.classList.remove('hold'); timer.classList.add('ready'); hint.textContent = 'Release to start'; } }, 450);
+      }
+    }
+    function release() {
+      if (state === 'holding') { clearTimeout(armTimeout); state = 'idle'; timer.classList.remove('hold'); hint.textContent = 'Hold a little longer until it turns green'; }
+      else if (state === 'armed') { state = 'running'; timer.classList.remove('ready'); start = performance.now(); hint.textContent = 'Press to stop'; tick(); }
+    }
+    timer.addEventListener('pointerdown', function (e) { e.preventDefault(); timer.focus(); press(); });
+    timer.addEventListener('pointerup', release);
+    timer.addEventListener('pointerleave', function () { if (state === 'holding') release(); });
+    document.addEventListener('keydown', function (e) {
+      if (e.code === 'Space' && document.activeElement === timer) { e.preventDefault(); if (!e.repeat) press(); }
+    });
+    document.addEventListener('keyup', function (e) {
+      if (e.code === 'Space' && document.activeElement === timer) { e.preventDefault(); release(); }
+    });
+    scramble();
   })();
 </script>
-
 </body>
 </html>
